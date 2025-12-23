@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  padding: 12px 20px;
+  color: orange;
+  box-shadow:3px 3px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Nav links */
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: gray;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  text-decoration:none;
+  color:orange;
+  transition:all 0.7s ease;
+}
+
+/* Menu icon */
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+span{
+    margin-left:20px;
+    font-size:22px;
+    /* padding: 22px 20px; */
+}
+/* Hide checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/*MOBILE VIEW */
+@media (max-width: 768px) {
+
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    align-items:center;
+    width: 100%;
+    background-color: white;
+    flex-direction: column;
+    display: none;
+  }
+
+  .nav-links a {
+    padding: 12px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+  }
+
+  /* Show menu when checkbox checked */
+  #menu-toggle:checked + .menu-icon + .nav-links {
+    display: flex;
+  }
+}
+
+/* TABLET VIEW  */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .nav-links a {
+    font-size: 10px;
+  }
+}
+.banner-1{
+  width:100%;
+  margin-top:0.1rem;
+}
+.phone-div{
+  width:100%;
+  display:flex;
+}
+.p1{
+  font-size:3rem;
+  margin-top:12rem;
+  margin-left:6rem;
+  
+}
